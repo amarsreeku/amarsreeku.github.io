@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace amarsreeku.github.io with your live domain before deploying
 Sitemap: https://amarsreeku.github.io/sitemap.xml
